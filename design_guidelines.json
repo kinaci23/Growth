@@ -1,0 +1,197 @@
+{
+  "theme_archetype": {
+    "domain": "Personal Growth / Gamification",
+    "theme": "Light",
+    "archetype": "Archetype 6 (Vibrant Play) combined with Archetype 1 (Organic & Earthy)",
+    "description": "A warm, slightly cinematic, emotionally engaging RPG companion app. Not a productivity tool. The digital character is the core focus, acting as a visual representation of real-life progress. Uses confident, warm colors with zero purple/violet gradients."
+  },
+  "typography": {
+    "primary_font": "Fredoka",
+    "primary_font_fallback": "sans-serif",
+    "secondary_font": "Nunito",
+    "secondary_font_fallback": "sans-serif",
+    "usage": {
+      "h1": { "fontFamily": "Fredoka", "fontSize": 36, "fontWeight": "bold", "lineHeight": 42 },
+      "h2": { "fontFamily": "Fredoka", "fontSize": 28, "fontWeight": "bold", "lineHeight": 34 },
+      "h3": { "fontFamily": "Fredoka", "fontSize": 22, "fontWeight": "600", "lineHeight": 28 },
+      "body": { "fontFamily": "Nunito", "fontSize": 16, "fontWeight": "400", "lineHeight": 24 },
+      "label": { "fontFamily": "Nunito", "fontSize": 14, "fontWeight": "600", "textTransform": "uppercase", "letterSpacing": 1.2 }
+    }
+  },
+  "color_palette": {
+    "background": {
+      "main": "#FDFBF7",
+      "surface": "#FFFFFF",
+      "highlight": "#FFF3E0"
+    },
+    "brand": {
+      "primary": "#FF6B6B",
+      "secondary": "#FFB703",
+      "accent": "#8AB17D"
+    },
+    "text": {
+      "primary": "#2D3142",
+      "secondary": "#9095A7",
+      "disabled": "#D1D5DB"
+    },
+    "status": {
+      "success": "#8AB17D",
+      "streak_flame": "#FF8FA3",
+      "xp_bar": "#FFB703"
+    },
+    "forbidden_colors": ["#9D4CDD", "#1B93A4", "Purple gradients"]
+  },
+  "spacing_scale": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "xxl": 48,
+    "xxxl": 64,
+    "border_radius": {
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "pill": 9999
+    }
+  },
+  "localization_turkish": {
+    "character_title": "Karakterin",
+    "today_quests": "Bugünkü Görevler",
+    "streak": "Seri",
+    "level": "Seviye",
+    "achievements": "Başarımlar",
+    "weekly_summary": "Haftalık Özet",
+    "settings": "Ayarlar",
+    "xp": "TP",
+    "complete_button": "Tamamla"
+  },
+  "avatar_composition_strategy": {
+    "architecture": "Static layered system using z-index absolute positioning. Center aligned. Base layer (z:1) + Outfit (z:2) + Accessory (z:3).",
+    "base_body": "A cute, soft-edged blob or creature (e.g., a warm cream-colored minimal mascot). Always centered and large on the Home screen.",
+    "evolution_rules": "Character evolves based on the most-progressed growth area. 5 stages per area.",
+    "stages_by_area": {
+      "Software Development": {
+        "stage_1": { "outfit": "none", "accessory": "none", "description": "Base character" },
+        "stage_2": { "outfit": "none", "accessory": "Coffee Mug emoji/icon", "description": "Fueling up" },
+        "stage_3": { "outfit": "Tech Hoodie", "accessory": "Coffee Mug", "description": "Comfortable coder" },
+        "stage_4": { "outfit": "Tech Hoodie", "accessory": "Laptop", "description": "Getting serious" },
+        "stage_5": { "outfit": "Cyber Visor", "accessory": "Floating Code Icons", "description": "Master architect" }
+      },
+      "Reading": {
+        "stage_1": { "outfit": "none", "accessory": "none", "description": "Base character" },
+        "stage_2": { "outfit": "none", "accessory": "Single Book", "description": "Starting to read" },
+        "stage_3": { "outfit": "Cozy Cardigan", "accessory": "Single Book", "description": "Bookworm" },
+        "stage_4": { "outfit": "Cozy Cardigan", "accessory": "Reading Glasses + Stack of Books", "description": "Avid reader" },
+        "stage_5": { "outfit": "Scholar Robe", "accessory": "Magical Glowing Tome", "description": "Master of lore" }
+      },
+      "Language Learning": {
+        "stage_1": { "outfit": "none", "accessory": "none", "description": "Base character" },
+        "stage_2": { "outfit": "none", "accessory": "Folded Map", "description": "Planning the journey" },
+        "stage_3": { "outfit": "Travel Backpack", "accessory": "Folded Map", "description": "Ready to go" },
+        "stage_4": { "outfit": "Explorer Hat + Backpack", "accessory": "Compass", "description": "World traveler" },
+        "stage_5": { "outfit": "Pilot Jacket", "accessory": "Spinning Globe", "description": "Polyglot explorer" }
+      },
+      "Fitness": {
+        "stage_1": { "outfit": "none", "accessory": "none", "description": "Base character" },
+        "stage_2": { "outfit": "Sweatband", "accessory": "none", "description": "Warming up" },
+        "stage_3": { "outfit": "Sweatband", "accessory": "Water Bottle", "description": "Hydrated" },
+        "stage_4": { "outfit": "Tracksuit", "accessory": "Dumbbell", "description": "Getting strong" },
+        "stage_5": { "outfit": "Champion Belt", "accessory": "Golden Dumbbell", "description": "Peak fitness" }
+      },
+      "Career": {
+        "stage_1": { "outfit": "none", "accessory": "none", "description": "Base character" },
+        "stage_2": { "outfit": "none", "accessory": "Notepad", "description": "Taking notes" },
+        "stage_3": { "outfit": "Smart Tie / Scarf", "accessory": "Notepad", "description": "Dressing up" },
+        "stage_4": { "outfit": "Tailored Suit", "accessory": "Briefcase", "description": "Professional" },
+        "stage_5": { "outfit": "Executive Coat", "accessory": "Golden Pen & Trophy", "description": "CEO level" }
+      },
+      "Social Skills": {
+        "stage_1": { "outfit": "none", "accessory": "none", "description": "Base character" },
+        "stage_2": { "outfit": "none", "accessory": "Smiley Pin", "description": "Friendly" },
+        "stage_3": { "outfit": "Party Hat", "accessory": "Smiley Pin", "description": "Outgoing" },
+        "stage_4": { "outfit": "Charismatic Jacket", "accessory": "Megaphone", "description": "Public speaker" },
+        "stage_5": { "outfit": "Sparkling Cape", "accessory": "Spotlight", "description": "Center of attention" }
+      }
+    }
+  },
+  "screens": {
+    "Onboarding": {
+      "layout": "Centered, step-by-step. Large friendly typography.",
+      "components": [
+        "Greeting Text (Merhaba!)",
+        "Name Input (clean underline or rounded soft input)",
+        "Growth Area Selection (Max 3) - toggleable bento-style cards",
+        "Primary CTA (Başla - Start)"
+      ]
+    },
+    "Home": {
+      "layout": "Hero-centric. The top 60% of the screen is the character in its environment. Bottom 40% is the daily loop.",
+      "components": [
+        "Top Bar: 'Karakterin' title, 'Seri' (streak flame icon + number), 'Seviye' (level badge)",
+        "Hero Section: Large evolving character centered. Floating gently (using React Native Animated).",
+        "XP Bar: Thick, rounded, smooth fill animation. Located right below the character.",
+        "Quests Section: 'Bugünkü Görevler' header. List of 3 daily quests. Tappable rows with satisfying checkmark animations."
+      ],
+      "interactions": "Tapping a quest marks it complete, plays a soft pop sound, fills XP bar slightly, triggers character happy animation (bounce/scale)."
+    },
+    "Weekly_Summary": {
+      "layout": "Card-based, celebration vibe.",
+      "components": [
+        "Header: 'Haftalık Özet'",
+        "Stats: Quests completed, XP gained, areas leveled up.",
+        "Visual: Confetti or character cheering."
+      ]
+    },
+    "Achievements": {
+      "layout": "Grid of badges.",
+      "components": [
+        "Header: 'Başarımlar'",
+        "Grid: Locked badges are greyscale, unlocked are vibrant and shiny."
+      ]
+    },
+    "Settings": {
+      "layout": "Standard list layout.",
+      "components": [
+        "Header: 'Ayarlar'",
+        "Edit Name, Edit Growth Areas (Warning: Might reset character path)."
+      ]
+    }
+  },
+  "components_design": {
+    "QuestCard": {
+      "style": "bg-white, shadow-sm (soft ambient shadow), rounded-2xl, p-4, flex-row, align-center. Active state has a subtle border of brand.primary.",
+      "typography": "body text, #2D3142. Completed state: strikethrough, opacity-50."
+    },
+    "XPBar": {
+      "style": "h-4, bg-gray-100, rounded-full, overflow-hidden",
+      "fill": "bg-brand.secondary (Yellow), rounded-full"
+    },
+    "StreakBadge": {
+      "style": "flex-row, items-center, bg-status.streak_flame (light opacity), px-3, py-1, rounded-full",
+      "typography": "label text, bold, #FF6B6B"
+    }
+  },
+  "testing": {
+    "attributes": "All interactive elements must use data-testid (e.g., data-testid='quest-complete-button', data-testid='onboarding-name-input')."
+  },
+  "assets": {
+    "reference_images": [
+      {
+        "category": "Character Base Reference",
+        "url": "https://images.unsplash.com/photo-1712725824834-5101660f6205?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwzfHxjdXRlJTIwc2ltcGxlJTIwbW9uc3RlciUyMG1hc2NvdHxlbnwwfHx8fDE3ODE1MzQ2MDh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Example of a cute, simple, soft-edged mascot base. Use standard simple vector shapes for the actual app."
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use React Native components (View, Text, TouchableOpacity) styled with StyleSheet. Do NOT use web HTML tags.",
+    "Implement the layered avatar using an absolute positioned View container where the Base Body is zIndex 1, Outfit is zIndex 2, Accessory is zIndex 3.",
+    "Use 'react-native-reanimated' or standard 'Animated' for the character's gentle floating animation and quest completion bounce.",
+    "Use 'expo-vector-icons' (e.g., FontAwesome5, Ionicons) for the accessory and outfit visual representations if custom SVG layers are not provided. The strategy defines these as emoji/icon compositions.",
+    "Ensure the hero character takes up significant screen real estate on the Home screen to build emotional attachment.",
+    "Follow the Turkish string mappings precisely.",
+    "Keep the UI minimalist. No inventories, no crafting menus. The daily loop must take < 60 seconds."
+  ]
+}
