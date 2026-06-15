@@ -16,6 +16,7 @@ import * as Haptics from "expo-haptics";
 import { api, CharacterState, Quest, User } from "@/src/api/client";
 import { getStoredUserId } from "@/src/state/session";
 import { LayeredAvatar } from "@/src/components/LayeredAvatar";
+import { StageUpModal } from "@/src/components/StageUpModal";
 import { colors, radius, shadow, spacing } from "@/src/theme";
 
 export default function HomeScreen() {
@@ -27,6 +28,12 @@ export default function HomeScreen() {
   const [refreshing, setRefreshing] = useState(false);
   const [completingId, setCompletingId] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [stageUp, setStageUp] = useState<{
+    area: string;
+    area_label: string;
+    new_stage: number;
+    description: string;
+  } | null>(null);
 
   const load = useCallback(async (uid: string) => {
     const [u, c, q] = await Promise.all([
@@ -91,7 +98,10 @@ export default function HomeScreen() {
       // refresh character to pick up stage changes
       const c = await api.getCharacter(userId);
       setCharacter(c);
-      if (res.leveled_up) {
+      if (res.stage_up) {
+        // celebrate stage evolution — full-screen modal
+        setStageUp(res.stage_up);
+      } else if (res.leveled_up) {
         showToast(`🎉 Seviye atladın! Seviye ${res.user.level}`);
       } else if (res.new_achievements.length > 0) {
         showToast(`🏆 Yeni başarım: ${res.new_achievements.length}`);
@@ -224,6 +234,15 @@ export default function HomeScreen() {
           <Text style={styles.toastText}>{toast}</Text>
         </View>
       )}
+
+      <StageUpModal
+        visible={stageUp !== null}
+        area={stageUp?.area ?? null}
+        areaLabel={stageUp?.area_label ?? ""}
+        newStage={stageUp?.new_stage ?? 1}
+        description={stageUp?.description ?? ""}
+        onClose={() => setStageUp(null)}
+      />
     </SafeAreaView>
   );
 }

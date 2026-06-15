@@ -83,6 +83,12 @@ export type CompleteQuestResponse = {
   xp_gained: number;
   new_achievements: string[];
   leveled_up: boolean;
+  stage_up: {
+    area: string;
+    area_label: string;
+    new_stage: number;
+    description: string;
+  } | null;
 };
 
 export const api = {
